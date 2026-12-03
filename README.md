@@ -1,16 +1,59 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**patidarharshitofficial/patidarharshitofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Harshit Patidar 👋
 
-Here are some ideas to get you started:
+**Aspiring Data Scientist · Python · Machine Learning · AI**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning through practical projects, experimentation, and problem-solving.
+
+![Typing introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=450&lines=Data+Science+%26+Machine+Learning;Building+with+Python;Always+learning%2C+always+improving)
+
+</div>
+
+## About Me
+
+I'm a student at Quantum University, interested in using data and machine learning to solve real-world problems. I'm building my technical foundation through hands-on projects and exploring practical applications of artificial intelligence.
+
+- **Current focus:** Python, data analysis, and machine learning
+- **Interests:** Computer vision, AI applications, and data-driven problem-solving
+- **Goal:** Build useful, reproducible projects and grow as a data science professional
+- **Opportunities:** Open to internships, collaboration, and learning opportunities
+
+## Languages & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+## Project Focus
+
+| Area | What I'm exploring |
+| :--- | :--- |
+| Computer Vision | Image classification and agricultural applications |
+| Data Science | Data exploration, visualization, and interpretation |
+| Machine Learning | Model development and evaluation |
+| Python Development | Practical applications and programming fundamentals |
+
+Public project showcases will be added as they are ready to share.
+
+## GitHub Activity
+
+<div align="center">
+
+[![Contribution streak](https://streak-stats.demolab.com?user=patidarharshitofficial&theme=github-dark-blue&hide_border=true)](https://github.com/patidarharshitofficial)
+
+</div>
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-patidarharshitofficial-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/patidarharshitofficial)
+
+---
+
+<div align="center">
+
+*Learn with curiosity. Build with purpose. Improve consistently.*
+
+</div>
