@@ -27,16 +27,16 @@ I'm a student at Quantum University, interested in using data and machine learni
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## Project Focus
+## Featured Projects
 
-| Area | What I'm exploring |
-| :--- | :--- |
-| Computer Vision | Image classification and agricultural applications |
-| Data Science | Data exploration, visualization, and interpretation |
-| Machine Learning | Model development and evaluation |
-| Python Development | Practical applications and programming fundamentals |
-
-Public project showcases will be added as they are ready to share.
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| [Orange Fruit Disease Detection](https://github.com/patidarharshitofficial/orange-fruit-disease-detection) | AI-based fruit disease classification | Python, TensorFlow, Streamlit |
+| [PhishGuard AI](https://github.com/patidarharshitofficial/ai-phishing-email-detection) | Explainable phishing email detection | Python, FastAPI, Scikit-learn |
+| [Sales Prediction](https://github.com/patidarharshitofficial/sales-prediction-project) | Predictive analytics with an R2 score of 0.9818 | Python, Random Forest |
+| [Unemployment Analysis India](https://github.com/patidarharshitofficial/unemployment-analysis-india) | Historical analysis of 1,007 observations across 28 regions | Pandas, Seaborn, Matplotlib |
+| [Web Technology Project](https://github.com/patidarharshitofficial/web-technology-project) | Interactive educational website | HTML, CSS, JavaScript |
+| [Simple Interest Calculator](https://github.com/patidarharshitofficial/simple-interest-calculator) | Financial calculation utility | Python |
 
 ## GitHub Activity
 
